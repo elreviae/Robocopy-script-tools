@@ -1,6 +1,6 @@
-![PowerShell](https://img.shields.io/badge/powershell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Windows 10/11](https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%20%7C%20%207.x-blue?style=for-the-badge&logo=powershell&logoColor=white)](https://microsoft.com/powershell)
+[![Windows Server](https://img.shields.io/badge/Windows%20Server-2019%20%20%7C%20%202022%20%20%7C%20%202025-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://microsoft.com)
+[![Windows 10/11](https://img.shields.io/badge/Windows_10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://microsoft.com)
 
 # Robocopy-script-tools
 Simple and powerful RoboCopy PowerShell scripts.

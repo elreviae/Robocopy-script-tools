@@ -1,4 +1,4 @@
-<# 
+﻿<# 
 FR : Script PowerShell pour copier des dossiers, sous-dossiers et fichiers 
 de "source" vers "destination" en utilisant la commande "robocopy" avec sortie de log.
 
