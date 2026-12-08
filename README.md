@@ -20,8 +20,7 @@ de "source" vers "destination" en utilisant la commande "robocopy" avec sortie d
 # /W:5 : Temps d'attente entre tentatives (5 secondes)
 # /LOG: : Spécifie le fichier de log
 # /NP : Ne pas afficher la progression (utile pour les logs)
-# /NJH : Pas d'en-tête de tâche dans le log
-# /NJS : Pas de résumé de tâche dans le log
+
 ```
 
 ## Robocopy_MIR_PS_Log_.ps1
@@ -43,6 +42,5 @@ de "source" vers "destination" en utilisant la commande "robocopy" avec sortie d
 # /W:5 : Temps d'attente entre tentatives (5 secondes)
 # /LOG: : Spécifie le fichier de log
 # /NP : Ne pas afficher la progression (utile pour les logs)
-# /NJH : Pas d'en-tête de tâche dans le log
-# /NJS : Pas de résumé de tâche dans le log
+
 ```
